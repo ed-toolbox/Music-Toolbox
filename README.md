@@ -119,7 +119,7 @@ The interface is organised into four main sections:
 Section| Contents
 Practice| Metronome, finger independence training and on-device FIT
 Sound| Drone, chord accompaniment and bass accompaniment
-Guitar| Planned guitar tools
+Guitar| Alt Tunings, Transpose & Optimise, Fretboard Visualiser 
 Theory| Planned theory tools
 
 Technical Details
