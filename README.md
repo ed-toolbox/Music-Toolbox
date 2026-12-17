@@ -142,8 +142,6 @@ Running the App
 
 Development Status
 
-Current version: 1.2.2
-
 The app is under development. The existing tools are implemented, while additional guitar and theory functionality remains planned.
 
 
