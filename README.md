@@ -149,4 +149,6 @@ The intention is to continue developing the toolbox as a collection of focused, 
 
 ---
 
-Ed's Toolbox is an independent personal project.
+The app has been built iteratively, with ideas, features and refinements developed through a combination of human direction, experimentation and AI-generated code.
+While the functionality is tested during development, the code has not undergone formal review, comprehensive testing or professional software engineering processes. As such, occasional bugs, inconsistencies or unexpected behaviour should be expected.
+This is an evolving personal project, built to explore ideas and create useful tools rather than as a professionally engineered software product.
