@@ -2,7 +2,7 @@ Ed's Toolbox
 
 A browser-based toolbox for guitar practice, musical accompaniment and instrumental development.
 
-Current version: 1.4.1
+Current version: 1.4.2
 
 I have a lot of apps, of which I use bits, and I was struggling to find what I wanted in one place. I started this to bring together a collection of (hopefully) practical tools designed to support guitar playing, practice and songwriting. Rather than focusing on structured lessons or formal music education (there are apps for that), my intent is more of a Swiss Army knife approach to utilities for working on timing, finger independence, tuning, musical ideas and accompaniment.
 
