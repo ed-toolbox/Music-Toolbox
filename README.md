@@ -2,7 +2,7 @@
 
 A browser-based toolbox for guitar and bass practice, accompaniment, songwriting and music theory.
 
-**Current version: 1.13.2**
+**Current version: 1.13.3**
 
 ## About
 
@@ -289,7 +289,9 @@ A reference of common progressions in any key, with guitar and piano voicings.
 - Sliders are locked until tapped. Sliders are dimmed until you tap them once, which stops accidental changes while you scroll. The +/− buttons are quicker for exact tempo changes.
 - Tools can run together. The Drone and the three Sound parts can play at the same time as each other and as one of the Practice tools. The Metronome, Finger Independence Training and On-device FIT share one timing engine, so only one of those three runs at a time.
 - Only Practice and Sound keep playing when you move to another tab. Playback in the Instruments and Theory tools stops when you leave that tool.
-- Playback stops in the background. If you switch apps, switch tabs or lock the screen, everything stops. Keep the app on screen while you play.
+- Playback stops in the background. If you switch apps, switch tabs or lock the screen, everything stops. The screen is kept awake while anything is playing, where the browser allows it, so it won't time out mid-practice.
+- iPhone and iPad have not been tested yet. Safari can mute web audio while the silent switch is on, so if there's no sound, check that first.
+- If something goes wrong while playing, playback stops and a short message says so. Press Start to carry on.
 - Reference pitch. The A4 setting in Alt Tuning affects the tap-to-hear notes in Alt Tuning, Transpose & Optimise and the guitar Fretboard Visualiser. The Drone, the Sound parts and the bass tools always use A = 440 Hz.
 - Estimates, not rules. Voicing rankings, suggested positions and hand-movement figures are a guide to difficulty, not a verdict.
 
